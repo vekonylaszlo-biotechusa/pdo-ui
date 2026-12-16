@@ -1,0 +1,112 @@
+/* oblivion theme. Load AFTER dist/styles.css (the [data-theme] selector must come
+   after :root so the overrides win). Activate with <html data-theme="oblivion">. */
+
+[data-theme="oblivion"] {
+    /* ---- Brand ---- */
+    --accent: oklch(0.99 0.06 107.41);
+    --accent-foreground: oklch(0.94 0.03 215.14);
+
+    /* ---- Surface ---- */
+    --background: oklch(0.15 0 0 / 0.85);
+    --foreground: oklch(0.96 0.01 217.54);
+
+    /* ---- Card ---- */
+    --card: oklch(0.19 0 286.02 / 0.8);
+    --card-foreground: oklch(0.985 0 0);
+
+    /* ---- Popover ---- */
+    --popover: oklch(0.145 0 0);
+    --popover-foreground: oklch(0.985 0 0);
+
+    /* ---- Titlebar ---- */
+    --titlebar: oklch(0.15 0 0);
+    --titlebar-foreground: oklch(0.96 0.01 217.54);
+
+    /* ---- Primary ---- */
+    --primary: oklch(from var(--accent) l c h);
+    --primary-foreground: oklch(0.2 0 286.22);
+    --shadow-primary: none;
+
+    /* ---- Secondary ---- */
+    --secondary: oklch(0.23 0.01 278.03);
+    --secondary-foreground: oklch(1 0 0);
+    --shadow-secondary: none;
+
+    /* ---- Destructive ---- */
+    --destructive: oklch(0.65 0.23 26.38);
+    --destructive-foreground: oklch(1 0 0);
+    --shadow-destructive: none;
+
+    /* ---- Warning ---- */
+    --warning: oklch(0.69 0.2 34.5);
+    --warning-foreground: oklch(0.2 0.03 23.64);
+    --shadow-warning: none;
+
+    /* ---- Success ---- */
+    --success: oklch(0.89 0.25 138.49);
+    --success-foreground: oklch(0.15 0 0);
+    --shadow-success: none;
+
+    /* ---- Muted / Border / Input / Ring ---- */
+    --muted: oklch(0.22 0 286.24);
+    --muted-foreground: oklch(0.64 0.01 182.92);
+    --border: oklch(0.569 0 0);
+    --input: oklch(0.269 0 0);
+    --input-border: oklch(0.71 0 0 / 0.38);
+    --ring: oklch(0.439 0 0);
+
+    /* ---- Charts ---- */
+    --chart-1: oklch(0.488 0.243 264.376);
+    --chart-2: oklch(0.696 0.17 162.48);
+    --chart-3: oklch(0.769 0.188 70.08);
+    --chart-4: oklch(0.627 0.265 303.9);
+    --chart-5: oklch(0.645 0.246 16.439);
+
+    /* ---- Sidebar ---- */
+    --sidebar: oklch(0.205 0 0);
+    --sidebar-foreground: oklch(0.985 0 0);
+    --sidebar-primary: oklch(0.488 0.243 264.376);
+    --sidebar-primary-foreground: oklch(0.985 0 0);
+    --sidebar-accent: oklch(0.269 0 0);
+    --sidebar-accent-foreground: oklch(0.985 0 0);
+    --sidebar-border: oklch(0.269 0 0);
+    --sidebar-ring: oklch(0.439 0 0);
+
+    /* ---- Highlight ---- */
+    --highlight: oklch(0.75 0.13 205.73);
+    --highlight-foreground: oklch(0.2 0 286.22);
+
+    /* ---- Info ---- */
+    --info: oklch(0.75 0.13 205.73);
+    --info-foreground: oklch(0.2 0 286.22);
+
+    /* ---- Radii ---- */
+    --radius-lg: 1px;
+    --radius-md: 1px;
+    --radius-sm: 0px;
+    --radius-xs: 0px;
+
+    /* ---- Elevation shadows ---- */
+    --elevation-xs: 0 1px 2px rgb(0 0 0 / 0.2);
+    --elevation-sm: 0 1px 3px rgb(0 0 0 / 0.3), 0 1px 2px -1px rgb(0 0 0 / 0.3);
+    --elevation-md:
+        0 4px 6px -1px rgb(0 0 0 / 0.3), 0 2px 4px -2px rgb(0 0 0 / 0.3);
+    --elevation-lg:
+        0 10px 15px -3px rgb(0 0 0 / 0.4), 0 4px 6px -4px rgb(0 0 0 / 0.3);
+
+    /* ---- Depth shadow ---- */
+    --depth-shadow: 0 -1px rgba(255, 255, 255, 0.08);
+
+    /* ---- Surface tint ---- */
+    --surface-tint: color-mix(in srgb, var(--input) 32%, transparent);
+    --surface-tint-hover: color-mix(in srgb, var(--input) 48%, transparent);
+    --surface-tint-active: color-mix(in srgb, var(--input) 64%, transparent);
+
+    /* ---- Backdrop ---- */
+    --backdrop: rgb(0 0 0 / 0.32);
+    --backdrop-accent: oklch(from var(--accent) 0.09 c h / 0.3);
+    --panel-blur: 4px;
+
+    /* ---- Layout ---- */
+    --bg-clip-mode: border-box;
+}

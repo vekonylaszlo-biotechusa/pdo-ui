@@ -16,7 +16,7 @@
     --accent-foreground: oklch(0.205 0 0);
 
     /* ---- Surface ---- */
-    --background: oklch(0.96 0 0);
+    --background: oklch(0.99 0 0);
     --foreground: oklch(0.3 0.01 135.03);
 
     /* ---- Card ---- */
@@ -37,52 +37,37 @@
     /* ---- Primary ---- */
     --primary: oklch(from var(--accent) l calc(c + 0.02) h);
     --primary-foreground: oklch(1 0 0);
-    --shadow-primary:
-        inset 0 0 0 1px #2b314313, 0 0 0 0px #4575cd26,
-        inset 0 -1px 0 rgba(0, 0, 0, 0.25), 0 1px 1px rgba(0, 0, 0, 0.25),
-        0 2px 4px rgba(0, 0, 0, 0.1);
+    --shadow-primary: inset 0 0 0 1px #2b314313, 0 0 0 0px #4575cd26, inset 0 -1px 0 rgba(0, 0, 0, 0.25), 0 1px 1px rgba(0, 0, 0, 0.25), 0 2px 4px rgba(0, 0, 0, 0.1);
 
     /* ---- Secondary ---- */
     --secondary: oklch(0.99 0 0);
     --secondary-foreground: oklch(from var(--accent) 0.2 c h);
-    --shadow-secondary:
-        0 0 0 1px #2b314313,
-        0 0 0 var(--button-outline, 0px) var(--button-outline-color, #4575cd26),
-        0 1px 1px rgba(0, 0, 0, 0.1), 0 2px 4px rgba(0, 0, 0, 0.075);
+    --shadow-secondary: 0 0 0 1px #2b314313, 0 0 0 var(--button-outline, 0px) var(--button-outline-color, #4575cd26), 0 1px 1px rgba(0, 0, 0, 0.1), 0 2px 4px rgba(0, 0, 0, 0.075);
     --shadow-secondary-active: none;
 
     /* ---- Destructive ---- */
     --destructive: oklch(0.89 0.03 23.39);
     --destructive-foreground: oklch(0.58 0.19 30.4);
-    --shadow-destructive:
-        0 0 0 var(--button-outline, 0px) var(--button-outline-color, #4575cd4d),
-        inset 0 -1px 0 #a30000, inset 0 0 0 1px #cd0000,
-        0 1px 1px rgba(0, 0, 0, 0.1), 0 2px 4px rgba(0, 0, 0, 0.075);
+    --shadow-destructive: 0 0 0 var(--button-outline, 0px) var(--button-outline-color, #4575cd4d), inset 0 -1px 0 #a30000, inset 0 0 0 1px #cd0000, 0 1px 1px rgba(0, 0, 0, 0.1), 0 2px 4px rgba(0, 0, 0, 0.075);
 
     /* ---- Warning ---- */
     --warning: oklch(0.94 0.03 97.13);
     --warning-foreground: oklch(0.52 0.1 93.19);
-    --shadow-warning:
-        0 0 0 var(--button-outline, 0px) var(--button-outline-color, #4575cd4d),
-        inset 0 -1px 0 #b64710, inset 0 0 0 1px #ffa216,
-        0 1px 1px rgba(0, 0, 0, 0.1), 0 2px 4px rgba(0, 0, 0, 0.075);
+    --shadow-warning: 0 0 0 var(--button-outline, 0px) var(--button-outline-color, #4575cd4d), inset 0 -1px 0 #b64710, inset 0 0 0 1px #ffa216, 0 1px 1px rgba(0, 0, 0, 0.1), 0 2px 4px rgba(0, 0, 0, 0.075);
 
     /* ---- Success ---- */
     --success: oklch(0.92 0.01 149.24);
     --success-foreground: oklch(0.6 0.13 148.14);
-    --shadow-success:
-        0 0 0 var(--button-outline, 0px) var(--button-outline-color, #4575cd4d),
-        inset 0 -1px 0 #1b9145, inset 0 0 0 1px #2cea70,
-        0 1px 1px rgba(0, 0, 0, 0.1), 0 2px 4px rgba(0, 0, 0, 0.075);
+    --shadow-success: 0 0 0 var(--button-outline, 0px) var(--button-outline-color, #4575cd4d), inset 0 -1px 0 #1b9145, inset 0 0 0 1px #2cea70, 0 1px 1px rgba(0, 0, 0, 0.1), 0 2px 4px rgba(0, 0, 0, 0.075);
 
     /* ---- Muted / Border / Input / Ring ---- */
     --muted: oklch(0.97 0 0);
     --muted-foreground: oklch(from var(--accent) 0.65 0.015 h);
     --border: oklch(0.922 0 0);
     --input: oklch(0 0 0 / 0.03);
-    --input-border: oklch(0 0 0 / 0);
-    --input-shadow:
-        inset 0 1px 2px rgba(0, 0, 0, 0.39), 0 -1px 1px #fff, 0 1px 0 #fff;
+    --input-border: oklch(0 0 0 / 0.12);
+    --input-border-hover: oklch(0 0 0 / 0.22);
+    --input-shadow: inset 0 1px 1px oklch(0 0 0 / 0.05);
     --ring: oklch(0.708 0 0);
 
     /* ---- Charts ---- */
@@ -111,7 +96,7 @@
     --info-foreground: oklch(0.49 0.13 259.39);
 
     /* ---- Card shadow ---- */
-    --shadow-card-shadow: rgba(0, 0, 0, 0.05) 0px 8px 24px;
+    --shadow-card-shadow: 0 1px 2px rgba(0, 0, 0, 0.04), 0 8px 24px rgba(0, 0, 0, 0.05);
 
     /* ---- Glass buttons ---- */
     --gb-shadow: 0px 8px 16px rgba(0, 0, 0, 0.16);
@@ -346,12 +331,10 @@
     --radius-3xs: 2px;
 
     /* ---- Elevation shadows ---- */
-    --elevation-xs: 0 1px 2px rgb(0 0 0 / 0.05);
-    --elevation-sm: 0 1px 3px rgb(0 0 0 / 0.1), 0 1px 2px -1px rgb(0 0 0 / 0.1);
-    --elevation-md:
-        0 4px 6px -1px rgb(0 0 0 / 0.1), 0 2px 4px -2px rgb(0 0 0 / 0.1);
-    --elevation-lg:
-        0 10px 15px -3px rgb(0 0 0 / 0.1), 0 4px 6px -4px rgb(0 0 0 / 0.1);
+    --elevation-xs: 0 1px 1px rgb(0 0 0 / 0.04), 0 1px 2px rgb(0 0 0 / 0.04);
+    --elevation-sm: 0 1px 2px rgb(0 0 0 / 0.06), 0 2px 4px rgb(0 0 0 / 0.04);
+    --elevation-md: 0 2px 4px rgb(0 0 0 / 0.04), 0 6px 12px -2px rgb(0 0 0 / 0.08);
+    --elevation-lg: 0 4px 8px -2px rgb(0 0 0 / 0.06), 0 16px 32px -8px rgb(0 0 0 / 0.14);
 
     /* ---- Depth shadow ---- */
     --depth-shadow: 0 1px rgba(0, 0, 0, 0.04);
@@ -458,9 +441,9 @@
     --muted-foreground: oklch(0.708 0 0);
     --border: oklch(0.269 0 0);
     --input: oklch(1 0 0 / 0.04);
-    --input-border: oklch(1 0 0 / 0);
-    --input-shadow:
-        inset 0 1px 2px rgba(0, 0, 0, 0.5), 0 -1px 1px rgba(0, 0, 0, 0.3), 0 1px 0 rgba(255, 255, 255, 0.06);
+    --input-border: oklch(1 0 0 / 0.12);
+    --input-border-hover: oklch(1 0 0 / 0.24);
+    --input-shadow: inset 0 1px 2px rgba(0, 0, 0, 0.4);
     --ring: oklch(0.439 0 0);
 
     /* ---- Charts ---- */
@@ -595,236 +578,6 @@
     --bg-clip-mode: border-box;
 }
 
-[data-theme="oblivion"] {
-    /* ---- Brand ---- */
-    --accent: oklch(0.99 0.06 107.41);
-    --accent-foreground: oklch(0.94 0.03 215.14);
-
-    /* ---- Surface ---- */
-    --background: oklch(0.15 0 0 / 0.85);
-    --foreground: oklch(0.96 0.01 217.54);
-
-    /* ---- Card ---- */
-    --card: oklch(0.19 0 286.02 / 0.8);
-    --card-foreground: oklch(0.985 0 0);
-
-    /* ---- Popover ---- */
-    --popover: oklch(0.145 0 0);
-    --popover-foreground: oklch(0.985 0 0);
-
-    /* ---- Titlebar ---- */
-    --titlebar: oklch(0.15 0 0);
-    --titlebar-foreground: oklch(0.96 0.01 217.54);
-
-    /* ---- Primary ---- */
-    --primary: oklch(from var(--accent) l c h);
-    --primary-foreground: oklch(0.2 0 286.22);
-    --shadow-primary: none;
-
-    /* ---- Secondary ---- */
-    --secondary: oklch(0.23 0.01 278.03);
-    --secondary-foreground: oklch(1 0 0);
-    --shadow-secondary: none;
-
-    /* ---- Destructive ---- */
-    --destructive: oklch(0.65 0.23 26.38);
-    --destructive-foreground: oklch(1 0 0);
-    --shadow-destructive: none;
-
-    /* ---- Warning ---- */
-    --warning: oklch(0.69 0.2 34.5);
-    --warning-foreground: oklch(0.2 0.03 23.64);
-    --shadow-warning: none;
-
-    /* ---- Success ---- */
-    --success: oklch(0.89 0.25 138.49);
-    --success-foreground: oklch(0.15 0 0);
-    --shadow-success: none;
-
-    /* ---- Muted / Border / Input / Ring ---- */
-    --muted: oklch(0.22 0 286.24);
-    --muted-foreground: oklch(0.64 0.01 182.92);
-    --border: oklch(0.569 0 0);
-    --input: oklch(0.269 0 0);
-    --input-border: oklch(0.71 0 0 / 0.38);
-    --ring: oklch(0.439 0 0);
-
-    /* ---- Charts ---- */
-    --chart-1: oklch(0.488 0.243 264.376);
-    --chart-2: oklch(0.696 0.17 162.48);
-    --chart-3: oklch(0.769 0.188 70.08);
-    --chart-4: oklch(0.627 0.265 303.9);
-    --chart-5: oklch(0.645 0.246 16.439);
-
-    /* ---- Sidebar ---- */
-    --sidebar: oklch(0.205 0 0);
-    --sidebar-foreground: oklch(0.985 0 0);
-    --sidebar-primary: oklch(0.488 0.243 264.376);
-    --sidebar-primary-foreground: oklch(0.985 0 0);
-    --sidebar-accent: oklch(0.269 0 0);
-    --sidebar-accent-foreground: oklch(0.985 0 0);
-    --sidebar-border: oklch(0.269 0 0);
-    --sidebar-ring: oklch(0.439 0 0);
-
-    /* ---- Highlight ---- */
-    --highlight: oklch(0.75 0.13 205.73);
-    --highlight-foreground: oklch(0.2 0 286.22);
-
-    /* ---- Info ---- */
-    --info: oklch(0.75 0.13 205.73);
-    --info-foreground: oklch(0.2 0 286.22);
-
-    /* ---- Radii ---- */
-    --radius-lg: 1px;
-    --radius-md: 1px;
-    --radius-sm: 0px;
-    --radius-xs: 0px;
-
-    /* ---- Elevation shadows ---- */
-    --elevation-xs: 0 1px 2px rgb(0 0 0 / 0.2);
-    --elevation-sm: 0 1px 3px rgb(0 0 0 / 0.3), 0 1px 2px -1px rgb(0 0 0 / 0.3);
-    --elevation-md:
-        0 4px 6px -1px rgb(0 0 0 / 0.3), 0 2px 4px -2px rgb(0 0 0 / 0.3);
-    --elevation-lg:
-        0 10px 15px -3px rgb(0 0 0 / 0.4), 0 4px 6px -4px rgb(0 0 0 / 0.3);
-
-    /* ---- Depth shadow ---- */
-    --depth-shadow: 0 -1px rgba(255, 255, 255, 0.08);
-
-    /* ---- Surface tint ---- */
-    --surface-tint: color-mix(in srgb, var(--input) 32%, transparent);
-    --surface-tint-hover: color-mix(in srgb, var(--input) 48%, transparent);
-    --surface-tint-active: color-mix(in srgb, var(--input) 64%, transparent);
-
-    /* ---- Backdrop ---- */
-    --backdrop: rgb(0 0 0 / 0.32);
-    --backdrop-accent: oklch(from var(--accent) 0.09 c h / 0.3);
-    --panel-blur: 4px;
-
-    /* ---- Layout ---- */
-    --bg-clip-mode: border-box;
-}
-
-[data-theme="rsi"] {
-    /* ---- Brand ---- */
-    --accent: oklch(0.72 0.14 246.36);
-    --accent-foreground: oklch(0 0 0);
-
-    /* ---- Surface ---- */
-    --background: oklch(0.22 0.03 238.67);
-    --foreground: oklch(1 0 0);
-
-    /* ---- Card ---- */
-    --card: oklch(0.28 0.05 239.01);
-    --card-foreground: oklch(0.985 0 0);
-
-    /* ---- Popover ---- */
-    --popover: oklch(0.33 0.06 239.9);
-    --popover-foreground: oklch(0.985 0 0);
-
-    /* ---- Titlebar ---- */
-    --titlebar: oklch(0.28 0.05 239.01);
-    --titlebar-foreground: oklch(0.96 0.01 217.54);
-
-    /* ---- Primary ---- */
-    --primary: oklch(from var(--accent) l c h);
-    --primary-foreground: oklch(0 0 0);
-    --shadow-primary:
-        inset 0 0 0 1px #787d9313,
-        0 0 0 var(--button-outline, 0px) var(--button-outline-color, #4575cd26),
-        inset 0 0 0 1px rgba(255, 255, 255, 0.1),
-        inset 0 1px 0 rgba(255, 255, 255, 0.1), 0 1px 2px rgba(0, 0, 0, 0.5),
-        0 2px 4px rgba(0, 0, 0, 0.25);
-
-    /* ---- Secondary ---- */
-    --secondary: oklch(0.23 0.01 278.03);
-    --secondary-foreground: oklch(0.985 0 0);
-    --shadow-secondary:
-        0 0 0 var(--button-outline, 0px) var(--button-outline-color, #4575cd26),
-        0 1px 2px rgba(0, 0, 0, 0.5);
-
-    /* ---- Destructive ---- */
-    --destructive: oklch(0.77 0.14 20.68);
-    --destructive-foreground: oklch(0 0 0);
-    --shadow-destructive:
-        0 0 0 var(--button-outline, 0px) var(--button-outline-color, #4575cd4d),
-        inset 0 -1px 0 #ff8d8e, inset 0 0 0 1px #ff8d8e,
-        inset 0 1px 0 rgba(255, 255, 255, 0.075),
-        inset 0 2px 4px rgba(255, 255, 255, 0.025),
-        0 1px 2px rgba(0, 0, 0, 0.5), 0 2px 4px rgba(0, 0, 0, 0.25);
-
-    /* ---- Warning ---- */
-    --warning: oklch(0.65 0.16 54.52);
-    --warning-foreground: oklch(0 0 0);
-    --shadow-warning:
-        0 0 0 var(--button-outline, 0px) var(--button-outline-color, #4575cd4d),
-        inset 0 -1px 0 #d45622, inset 0 0 0 1px #e16d2c,
-        0 1px 1px rgba(0, 0, 0, 0.1), 0 2px 4px rgba(0, 0, 0, 0.075);
-
-    /* ---- Success ---- */
-    --success: oklch(0.78 0.23 135.7);
-    --success-foreground: oklch(0 0 0);
-    --shadow-success:
-        0 0 0 var(--button-outline, 0px) var(--button-outline-color, #4575cd4d),
-        inset 0 -1px 0 #2d997c, inset 0 0 0 1px #60cc9a,
-        0 1px 1px rgba(0, 0, 0, 0.1), 0 2px 4px rgba(0, 0, 0, 0.075);
-
-    /* ---- Muted / Border / Input / Ring ---- */
-    --muted: oklch(0.18 0.03 239.89);
-    --muted-foreground: oklch(0.73 0.08 232.38);
-    --border: oklch(0.44 0.08 240.49);
-    --input: oklch(0.22 0.03 238.67);
-    --input-border: oklch(0.72 0.14 246.37);
-    --ring: oklch(0.72 0.14 246.36);
-
-    /* ---- Charts ---- */
-    --chart-1: oklch(0.488 0.243 264.376);
-    --chart-2: oklch(0.696 0.17 162.48);
-    --chart-3: oklch(0.769 0.188 70.08);
-    --chart-4: oklch(0.627 0.265 303.9);
-    --chart-5: oklch(0.645 0.246 16.439);
-
-    /* ---- Sidebar ---- */
-    --sidebar: oklch(0.205 0 0);
-    --sidebar-foreground: oklch(0.985 0 0);
-    --sidebar-primary: oklch(0.488 0.243 264.376);
-    --sidebar-primary-foreground: oklch(0.985 0 0);
-    --sidebar-accent: oklch(0.269 0 0);
-    --sidebar-accent-foreground: oklch(0.985 0 0);
-    --sidebar-border: oklch(0.269 0 0);
-    --sidebar-ring: oklch(0.439 0 0);
-
-    /* ---- Highlight ---- */
-    --highlight: oklch(0.39 0.07 240);
-    --highlight-foreground: oklch(0.99 0 0);
-
-    /* ---- Info ---- */
-    --info: oklch(0.62 0.2 262.45);
-    --info-foreground: oklch(0 0 0);
-
-    /* ---- Radii ---- */
-    --radius-md: 4px;
-
-    /* ---- Elevation shadows ---- */
-    --elevation-xs: 0 1px 2px rgb(0 0 0 / 0.2);
-    --elevation-sm: 0 1px 3px rgb(0 0 0 / 0.3), 0 1px 2px -1px rgb(0 0 0 / 0.3);
-    --elevation-md:
-        0 4px 6px -1px rgb(0 0 0 / 0.3), 0 2px 4px -2px rgb(0 0 0 / 0.3);
-    --elevation-lg:
-        0 10px 15px -3px rgb(0 0 0 / 0.4), 0 4px 6px -4px rgb(0 0 0 / 0.3);
-
-    /* ---- Depth shadow ---- */
-    --depth-shadow: 0 -1px rgba(255, 255, 255, 0.08);
-
-    /* ---- Surface tint ---- */
-    --surface-tint: color-mix(in srgb, var(--input) 32%, transparent);
-    --surface-tint-hover: color-mix(in srgb, var(--input) 48%, transparent);
-    --surface-tint-active: color-mix(in srgb, var(--input) 64%, transparent);
-
-    /* ---- Layout ---- */
-    --bg-clip-mode: border-box;
-}
-
 @theme inline {
     /* ---- Brand ---- */
     --color-accent: var(--accent);
@@ -880,6 +633,7 @@
     --color-border: var(--border);
     --color-input: var(--input);
     --color-input-border: var(--input-border);
+    --color-input-border-hover: var(--input-border-hover);
     --color-ring: var(--ring);
 
     /* ---- Charts ---- */
@@ -1087,6 +841,7 @@
         --metallic-rotation 0.9s cubic-bezier(0.32, 0.72, 0, 1),
         transform 300ms cubic-bezier(0.32, 0.72, 0, 1);
 }
+
 .metal-ring-before:hover,
 .metal-ring-before:focus-visible {
     --metallic-rotation: 18deg;
@@ -1109,12 +864,23 @@
     pointer-events: none;
 }
 
-.noise {
-    inset: 0;
-    flex: 0 0 auto;
-    position: absolute;
-    pointer-events: none;
-    z-index: 999;
-    background-image: url("./lib/noise-light.png?inline");
-    opacity: var(--noise-opacity, 0.2);
+/* Dark card (meeting card): graphite surface; token overrides are scoped to
+   the card so nested text, links and secondary buttons flip with it. */
+[data-slot="card"][data-variant="dark"] {
+    --foreground: oklch(0.96 0 0);
+    --card-foreground: oklch(0.96 0 0);
+    --muted-foreground: oklch(0.7 0.005 170);
+    --border: oklch(1 0 0 / 0.1);
+    --secondary: oklch(0.3 0 0);
+    --secondary-foreground: oklch(0.9 0 0);
+    --shadow-secondary: inset 0 0 0 1px oklch(1 0 0 / 0.06);
+    --primary: oklch(from var(--accent) 0.75 c h);
+    background: oklch(0.23 0 0);
+    color: var(--foreground);
+}
+
+[data-slot="card"][data-variant="dark"] a {
+    color: oklch(from var(--accent) 0.78 c h);
+    text-decoration: underline;
+    text-underline-offset: 3px;
 }
