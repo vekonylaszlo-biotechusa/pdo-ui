@@ -1,0 +1,435 @@
+/* operate theme. Load AFTER dist/styles.css (the [data-theme] selector must come
+   after :root so the overrides win). Activate with <html data-theme="operate">. */
+
+/* Operate CRM theme (operate.so): cool green-tinted neutrals, one forest-green
+   accent, ember orange for warnings, 16px inset panels, soft layered shadows.
+   Sampled from operate.so design tokens and the team's product screenshots. */
+[data-theme="operate"] {
+    /* ---- Glass buttons: primary is Operate green (send / confirm) ---- */
+    --gb-shadow: 0 1px 1px rgba(0, 40, 80, 0.18), 0 2px 4px -1px rgba(0, 40, 80, 0.14);
+    --gb-primary: oklch(0.708 0.158 240.7);
+    --gb-primary-foreground: oklch(1 0 0);
+    --gb-primary-before-bg: linear-gradient(146.26deg, #45bdfc 8.55%, #1babf9 57.49%, #0f96e6 86.93%);
+
+    --accent: oklch(0.708 0.158 240.7);
+    --accent-foreground: oklch(0.99 0 0);
+    --background: oklch(0.975 0 0);
+    --foreground: oklch(0.33 0.045 245);
+    --card: oklch(0.99 0 0);
+    --card-border: oklch(0.92 0.004 240);
+    --card-foreground: var(--foreground);
+    --card-inset: oklch(0.96 0 0);
+    --card-inset-border: oklch(0.92 0.004 240);
+    --popover: oklch(1 0 0);
+    --popover-foreground: var(--foreground);
+    --titlebar: oklch(0.985 0 0);
+    --titlebar-foreground: oklch(0.3 0.05 245);
+    --primary: oklch(0.708 0.158 240.7);
+    --primary-foreground: oklch(0.92 0 0);
+    --shadow-primary: inset 0 0 0 1px oklch(1 0 0 / 0.18), 0 1px 1px rgba(0, 40, 80, 0.25), 0 2px 4px rgba(0, 40, 80, 0.1);
+    --secondary: oklch(0.94 0 0);
+    --secondary-foreground: oklch(0.5 0.14 241);
+    --shadow-secondary: 0 0 0 1px oklch(0.708 0.158 240.7 / 0.9), 0 0 0 var(--button-outline, 0px) var(--button-outline-color, oklch(0.708 0.158 240.7 / 0.2));
+    --shadow-secondary-active: none;
+    --destructive: oklch(0.94 0.03 30);
+    --destructive-foreground: oklch(0.55 0.19 30);
+    --shadow-destructive: 0 0 0 var(--button-outline, 0px) var(--button-outline-color, oklch(0.708 0.158 240.7 / 0.3)), inset 0 0 0 1px oklch(0.55 0.19 30 / 0.5), 0 1px 1px rgba(0, 0, 0, 0.06);
+    --warning: oklch(0.95 0.04 60);
+    --warning-foreground: oklch(0.6 0.19 45);
+    --shadow-warning: 0 0 0 var(--button-outline, 0px) var(--button-outline-color, oklch(0.708 0.158 240.7 / 0.3)), inset 0 0 0 1px oklch(0.66 0.19 45 / 0.55), 0 1px 1px rgba(0, 0, 0, 0.06);
+    --success: oklch(0.94 0.04 148);
+    --success-foreground: oklch(0.5 0.15 146);
+    --shadow-success: 0 0 0 var(--button-outline, 0px) var(--button-outline-color, oklch(0.5 0.15 146 / 0.3)), inset 0 0 0 1px oklch(0.55 0.15 147 / 0.5), 0 1px 1px rgba(0, 0, 0, 0.06);
+    --muted: oklch(0.96 0 0);
+    --muted-foreground: oklch(0.6 0.02 245);
+    --border: oklch(0.91 0.004 240);
+    --input: oklch(1 0 0);
+    --input-border: oklch(0.88 0.006 240);
+    --input-border-hover: oklch(0.78 0.01 240);
+    --input-shadow: inset 0 1px 1px oklch(0.25 0.04 245 / 0.04);
+    --ring: oklch(0.708 0.158 240.7);
+    --chart-1: oklch(0.708 0.158 240.7);
+    --chart-2: oklch(0.6 0.14 280);
+    --chart-3: oklch(0.84 0.15 90);
+    --chart-4: oklch(0.7 0.16 60);
+    --chart-5: oklch(0.7 0.2 45);
+    --sidebar: oklch(0.985 0 0);
+    --sidebar-foreground: var(--foreground);
+    --sidebar-primary: oklch(0.708 0.158 240.7);
+    --sidebar-primary-foreground: oklch(0.99 0 0);
+    --sidebar-accent: oklch(0.955 0.003 240);
+    --sidebar-accent-foreground: var(--foreground);
+    --sidebar-border: oklch(0.91 0.004 240);
+    --sidebar-ring: oklch(0.708 0.158 240.7);
+    --highlight: oklch(0.94 0 0);
+    --highlight-foreground: var(--foreground);
+    --info: oklch(0.94 0.03 290);
+    --info-foreground: oklch(0.45 0.15 290);
+    --shadow-card-shadow: 0 0 0 0.5px rgba(0, 0, 0, 0.06), 0 1px 1px -0.5px rgba(0, 0, 0, 0.06), 0 4px 10px -2px rgba(0, 0, 0, 0.05);
+    --radius: 0.875rem;
+    --radius-lg: 14px;
+    --radius-md: 12px;
+    --radius-sm: 10px;
+    --radius-xs: 6px;
+    --radius-2xs: 3px;
+    --radius-3xs: 2px;
+    --elevation-xs: 0 1px 1px rgb(0 0 0 / 0.04);
+    --elevation-sm: 0 1px 2px rgb(0 0 0 / 0.06), 0 2px 4px -1px rgb(0 0 0 / 0.04);
+    --elevation-md: 0 2px 4px rgb(0 0 0 / 0.04), 0 8px 16px -4px rgb(0 0 0 / 0.08);
+    --elevation-lg: 0 4px 8px -2px rgb(0 0 0 / 0.06), 0 18px 36px -10px rgb(0 0 0 / 0.16);
+    --backdrop: rgb(0 20 5 / 0.32);
+}
+
+/* ---- Operate theme: component-level refinements -------------------------
+   Everything else is driven by tokens; these are the few places where the
+   Operate look needs a different shape rather than a different colour. */
+[data-theme="operate"] ::selection {
+    background: oklch(0.88 0.06 238);
+    color: oklch(0.25 0.05 245);
+}
+
+/* Cards: hairline + soft layered shadow instead of a heavy border. */
+[data-theme="operate"] [data-slot="card"] {
+    border-radius: 16px;
+    box-shadow: var(--shadow-card-shadow);
+}
+
+/* Inputs / composer: soft rounded surface, green focus ring. */
+[data-theme="operate"] [data-slot="input-control"],
+[data-theme="operate"] [data-slot="textarea-control"] {
+    border-radius: 12px;
+    box-shadow:
+        0 0 0 0.5px rgba(0, 0, 0, 0.05),
+        0 1px 1px -0.5px rgba(0, 0, 0, 0.06),
+        0 4px 10px -2px rgba(0, 0, 0, 0.04);
+}
+
+/* Segmented control (Low / Medium / High): gray track, white raised thumb. */
+[data-theme="operate"] [data-slot="toggle-group"][data-variant="default"] {
+    gap: 0;
+    padding: 2px;
+    border-radius: 10px;
+    background: var(--muted);
+}
+
+[data-theme="operate"] [data-slot="toggle-group"] [data-slot="toggle"] {
+    background: transparent;
+    box-shadow: none;
+    color: var(--muted-foreground);
+}
+
+[data-theme="operate"] [data-slot="toggle-group"] [data-slot="toggle"][data-pressed] {
+    background: var(--card);
+    color: var(--foreground);
+    box-shadow:
+        0 0 0 0.5px rgba(0, 0, 0, 0.06),
+        0 1px 2px rgba(0, 0, 0, 0.08);
+}
+
+/* Menu rows: flat gray hover, like the skills / deal-health dropdowns. */
+[data-theme="operate"] [data-slot="menu-item"][data-highlighted] {
+    background: var(--muted);
+    color: var(--foreground);
+}
+
+/* Status badges: tinted pill, no outline. */
+[data-theme="operate"] [data-slot="badge"] {
+    border-color: transparent;
+    font-weight: 450;
+}
+
+/* Composer: single-line input groups are full pills (Ask about customers…),
+   multi-line ones (textarea / block addons) get a large 20px radius. */
+[data-theme="operate"] [data-slot="input-group"] {
+    background: var(--card);
+    border-color: var(--border);
+    border-radius: 20px;
+    box-shadow:
+        0 0 0 0.5px rgba(0, 0, 0, 0.04),
+        0 1px 1px -0.5px rgba(0, 0, 0, 0.06),
+        0 6px 14px -4px rgba(0, 0, 0, 0.08);
+}
+
+[data-theme="operate"]
+    [data-slot="input-group"]:not(
+        :has(textarea, [data-align="block-end"], [data-align="block-start"])
+    ) {
+    border-radius: 9999px;
+}
+
+[data-theme="operate"] [data-slot="input-group"]::before {
+    border-radius: inherit;
+}
+
+[data-theme="operate"] [data-slot="input-group"] input::placeholder,
+[data-theme="operate"] [data-slot="input-group"] textarea::placeholder {
+    color: var(--muted-foreground);
+}
+
+/* Sidebar-style navigation (vertical underline tabs): flat rows, green text and
+   a slim rounded green bar on the active item, like Home / Deal Pipeline. */
+[data-theme="operate"] [data-slot="tabs-trigger"] {
+    font-weight: 450;
+}
+
+[data-theme="operate"]
+    [data-slot="tabs-list"][data-variant="underline"]
+    [data-slot="tabs-trigger"]:hover {
+    background: transparent;
+    color: var(--foreground);
+}
+
+[data-theme="operate"]
+    [data-slot="tabs-list"][data-variant="underline"]
+    [data-slot="tabs-trigger"][data-active] {
+    color: var(--primary);
+    font-weight: 500;
+}
+
+[data-theme="operate"]
+    [data-slot="tabs-list"][data-variant="underline"]
+    [data-slot="tab-indicator"] {
+    border-radius: 9999px;
+    background: var(--primary);
+}
+
+/* Status badges: a colored dot before the label (At risk / Off track / On track). */
+[data-theme="operate"] [data-slot="badge"]:is([data-variant="success"], [data-variant="warning"], [data-variant="error"], [data-variant="info"])::before {
+    content: "";
+    width: 4px;
+    height: 10px;
+    border-radius: 9999px;
+    background: currentColor;
+    flex: none;
+}
+
+/* Buttons (from the Operate button sheet): 8px rounded rectangles, medium weight.
+   default / success = green gradient, warning = ember-orange gradient,
+   destructive = deep red-orange gradient (Delete), secondary = white with a
+   hairline, ghost = flat text that fills gray on hover. Gradients carry a top
+   highlight and a darker 1px inner edge. */
+[data-theme="operate"] [data-slot="button"] {
+    border-radius: 8px;
+    font-weight: 500;
+    transition:
+        filter var(--duration-fast) ease,
+        transform var(--duration-fast) ease,
+        background-color var(--duration-fast) ease;
+}
+
+[data-theme="operate"] [data-slot="button"][data-size="sm"] {
+    border-radius: 6px;
+}
+
+[data-theme="operate"]
+    [data-slot="button"]:is(
+        [data-variant="default"],
+        [data-variant="success"],
+        [data-variant="warning"],
+        [data-variant="destructive"]
+    ) {
+    color: oklch(1 0 0);
+}
+
+[data-theme="operate"] [data-slot="button"][data-variant="default"] {
+    background: linear-gradient(180deg, #3fb9fb 0%, #1098e6 100%);
+    box-shadow:
+        inset 0 1px 0 rgba(255, 255, 255, 0.35),
+        inset 0 0 0 1px rgba(0, 80, 140, 0.35),
+        0 1px 2px rgba(0, 80, 140, 0.3);
+}
+
+[data-theme="operate"] [data-slot="button"][data-variant="default"]:hover {
+    background: linear-gradient(180deg, #52c1fc 0%, #1ba3f0 100%);
+}
+
+/* Success keeps a semantic green, independent of the brand color. */
+[data-theme="operate"] [data-slot="button"][data-variant="success"] {
+    background: linear-gradient(180deg, #1f9d27 0%, #0f7d18 100%);
+    box-shadow:
+        inset 0 1px 0 rgba(255, 255, 255, 0.28),
+        inset 0 0 0 1px rgba(0, 70, 10, 0.3),
+        0 1px 2px rgba(0, 60, 10, 0.3);
+}
+
+[data-theme="operate"] [data-slot="button"][data-variant="success"]:hover {
+    background: linear-gradient(180deg, #25aa2e 0%, #128a1c 100%);
+}
+
+[data-theme="operate"] [data-slot="button"][data-variant="warning"] {
+    background: linear-gradient(180deg, #f2733a 0%, #e0541a 100%);
+    box-shadow:
+        inset 0 1px 0 rgba(255, 255, 255, 0.3),
+        inset 0 0 0 1px rgba(150, 45, 0, 0.35),
+        0 1px 2px rgba(150, 45, 0, 0.3);
+}
+
+[data-theme="operate"] [data-slot="button"][data-variant="warning"]:hover {
+    background: linear-gradient(180deg, #f67f48 0%, #e65d22 100%);
+}
+
+[data-theme="operate"] [data-slot="button"][data-variant="destructive"] {
+    background: linear-gradient(180deg, #e04a1c 0%, #c23610 100%);
+    box-shadow:
+        inset 0 1px 0 rgba(255, 255, 255, 0.25),
+        inset 0 0 0 1px rgba(120, 25, 0, 0.4),
+        0 1px 2px rgba(120, 25, 0, 0.3);
+}
+
+[data-theme="operate"] [data-slot="button"][data-variant="destructive"]:hover {
+    background: linear-gradient(180deg, #e8562a 0%, #cc3d14 100%);
+}
+
+[data-theme="operate"] [data-slot="button"][data-variant="secondary"] {
+    background: var(--card);
+    color: var(--foreground);
+    box-shadow:
+        0 0 0 1px var(--border),
+        0 1px 2px rgba(0, 0, 0, 0.06);
+}
+
+[data-theme="operate"] [data-slot="button"][data-variant="secondary"]:hover {
+    background: var(--muted);
+}
+
+[data-theme="operate"] [data-slot="button"][data-variant="ghost"] {
+    color: var(--muted-foreground);
+}
+
+[data-theme="operate"] [data-slot="button"][data-variant="ghost"]:hover {
+    background: var(--muted);
+    color: var(--foreground);
+}
+
+/* Glass buttons keep their own pill shape; only the shadow follows Operate
+   (--gb-shadow, set in the theme block). */
+[data-theme="operate"] .gbtn-before {
+    border-radius: 9999px;
+}
+
+/* Floating surfaces (menu, select, popover, combobox, autocomplete, dialog,
+   sheet): hairline edge + soft layered shadow. */
+[data-theme="operate"]
+    :is(
+        [data-slot="menu-popup"],
+        [data-slot="menu-sub-content"],
+        [data-slot="popover-content"],
+        [data-slot="dialog-popup"],
+        [data-slot="alert-dialog-popup"],
+        [data-slot="sheet-popup"],
+        [data-slot="tooltip-content"]
+    ) {
+    border-color: var(--border);
+    box-shadow:
+        0 0 0 0.5px rgba(0, 0, 0, 0.05),
+        0 4px 6px -2px rgba(0, 0, 0, 0.05),
+        0 14px 28px -8px rgba(0, 0, 0, 0.14);
+}
+
+[data-theme="operate"] :is([data-slot="menu-popup"], [data-slot="select-popup"], [data-slot="combobox-popup"], [data-slot="autocomplete-popup"]) {
+    --elevation-lg:
+        0 4px 6px -2px rgb(0 0 0 / 0.05), 0 14px 28px -8px rgb(0 0 0 / 0.14);
+}
+
+[data-theme="operate"] [data-slot="select-list"],
+[data-theme="operate"] [data-slot="combobox-list"],
+[data-theme="operate"] [data-slot="autocomplete-list"] {
+    padding: 6px;
+}
+
+/* Choice-list look (Choice 2.0 reference): compact, nearly square popups
+   (8px) with 4px option rows and a neutral gray hover. The radius tokens are
+   re-scoped on the popup so every rounded-* utility inside follows. */
+[data-theme="operate"]
+    :is(
+        [data-slot="menu-popup"],
+        [data-slot="menu-sub-content"],
+        [data-slot="select-popup"],
+        [data-slot="combobox-popup"],
+        [data-slot="autocomplete-popup"]
+    ) {
+    --radius: 0.5rem;
+    --radius-lg: 8px;
+    --radius-md: 6px;
+    --radius-sm: 4px;
+}
+
+[data-theme="operate"]
+    :is(
+        [data-slot="menu-item"],
+        [data-slot="menu-checkbox-item"],
+        [data-slot="menu-radio-item"],
+        [data-slot="menu-sub-trigger"],
+        [data-slot="select-item"],
+        [data-slot="combobox-item"],
+        [data-slot="autocomplete-item"]
+    ) {
+    border-radius: 4px;
+    padding-block: 6px;
+    color: var(--foreground);
+}
+
+[data-theme="operate"]
+    :is(
+        [data-slot="menu-item"],
+        [data-slot="menu-checkbox-item"],
+        [data-slot="menu-radio-item"],
+        [data-slot="menu-sub-trigger"],
+        [data-slot="select-item"],
+        [data-slot="combobox-item"],
+        [data-slot="autocomplete-item"]
+    )[data-highlighted] {
+    background: var(--highlight);
+    color: var(--highlight-foreground);
+}
+
+[data-theme="operate"] [data-slot="menu-item"][data-variant="destructive"][data-highlighted] {
+    background: var(--destructive);
+    color: var(--destructive-foreground);
+}
+
+/* Checked checkbox: deep teal fill with white tick, 4px corners. */
+[data-theme="operate"] [data-slot="checkbox"] {
+    border-radius: 4px;
+}
+
+[data-theme="operate"] [data-slot="checkbox"][data-checked],
+[data-theme="operate"] [data-slot="checkbox"][data-indeterminate] {
+    background: oklch(0.33 0.045 245);
+    border-color: oklch(0.33 0.045 245);
+    color: oklch(1 0 0);
+}
+
+/* Destructive outline: white pill-less button like Secondary, but with a
+   deep red-orange label and hairline; hover tints the surface, never fills. */
+[data-theme="operate"] [data-slot="button"][data-variant="destructive-outline"] {
+    background: var(--card);
+    border-color: transparent;
+    color: #c23610;
+    box-shadow:
+        0 0 0 1px oklch(0.55 0.19 30 / 0.4),
+        0 1px 2px rgba(120, 25, 0, 0.08);
+}
+
+[data-theme="operate"] [data-slot="button"][data-variant="destructive-outline"]:hover {
+    background: oklch(0.96 0.025 30);
+    color: #a82d0c;
+    box-shadow:
+        0 0 0 1px oklch(0.55 0.19 30 / 0.55),
+        0 1px 2px rgba(120, 25, 0, 0.1);
+}
+
+[data-theme="operate"] [data-slot="button"][data-variant="destructive-outline"]:active {
+    background: oklch(0.93 0.04 30);
+}
+
+/* Switch: keep its original compact shape (6px corners, as in the base theme);
+   only the Operate colors apply. */
+[data-theme="operate"] [data-slot="switch"],
+[data-theme="operate"] [data-slot="switch-thumb"] {
+    border-radius: 6px;
+}
+
+[data-theme="operate"] [data-slot="switch"][data-unchecked] {
+    background: oklch(0.89 0.005 240);
+}

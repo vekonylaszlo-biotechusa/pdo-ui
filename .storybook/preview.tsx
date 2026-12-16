@@ -1,5 +1,8 @@
 import type { Decorator, Preview } from '@storybook/react';
 import '../src/styles.css';
+import '../src/themes/oblivion.css';
+import '../src/themes/rsi.css';
+import '../src/themes/operate.css';
 
 export const decorator: Decorator = (Story, context) => {
   const theme = context.globals.theme;
@@ -59,6 +62,10 @@ const preview: Preview = {
           {
             value: 'rsi',
             title: 'RSI',
+          },
+          {
+            value: 'operate',
+            title: 'Operate',
           },
         ],
       },

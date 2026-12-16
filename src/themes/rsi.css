@@ -1,0 +1,122 @@
+/* rsi theme. Load AFTER dist/styles.css (the [data-theme] selector must come
+   after :root so the overrides win). Activate with <html data-theme="rsi">. */
+
+[data-theme="rsi"] {
+    /* ---- Brand ---- */
+    --accent: oklch(0.72 0.14 246.36);
+    --accent-foreground: oklch(0 0 0);
+
+    /* ---- Surface ---- */
+    --background: oklch(0.22 0.03 238.67);
+    --foreground: oklch(1 0 0);
+
+    /* ---- Card ---- */
+    --card: oklch(0.28 0.05 239.01);
+    --card-foreground: oklch(0.985 0 0);
+
+    /* ---- Popover ---- */
+    --popover: oklch(0.33 0.06 239.9);
+    --popover-foreground: oklch(0.985 0 0);
+
+    /* ---- Titlebar ---- */
+    --titlebar: oklch(0.28 0.05 239.01);
+    --titlebar-foreground: oklch(0.96 0.01 217.54);
+
+    /* ---- Primary ---- */
+    --primary: oklch(from var(--accent) l c h);
+    --primary-foreground: oklch(0 0 0);
+    --shadow-primary:
+        inset 0 0 0 1px #787d9313,
+        0 0 0 var(--button-outline, 0px) var(--button-outline-color, #4575cd26),
+        inset 0 0 0 1px rgba(255, 255, 255, 0.1),
+        inset 0 1px 0 rgba(255, 255, 255, 0.1), 0 1px 2px rgba(0, 0, 0, 0.5),
+        0 2px 4px rgba(0, 0, 0, 0.25);
+
+    /* ---- Secondary ---- */
+    --secondary: oklch(0.23 0.01 278.03);
+    --secondary-foreground: oklch(0.985 0 0);
+    --shadow-secondary:
+        0 0 0 var(--button-outline, 0px) var(--button-outline-color, #4575cd26),
+        0 1px 2px rgba(0, 0, 0, 0.5);
+
+    /* ---- Destructive ---- */
+    --destructive: oklch(0.77 0.14 20.68);
+    --destructive-foreground: oklch(0 0 0);
+    --shadow-destructive:
+        0 0 0 var(--button-outline, 0px) var(--button-outline-color, #4575cd4d),
+        inset 0 -1px 0 #ff8d8e, inset 0 0 0 1px #ff8d8e,
+        inset 0 1px 0 rgba(255, 255, 255, 0.075),
+        inset 0 2px 4px rgba(255, 255, 255, 0.025),
+        0 1px 2px rgba(0, 0, 0, 0.5), 0 2px 4px rgba(0, 0, 0, 0.25);
+
+    /* ---- Warning ---- */
+    --warning: oklch(0.65 0.16 54.52);
+    --warning-foreground: oklch(0 0 0);
+    --shadow-warning:
+        0 0 0 var(--button-outline, 0px) var(--button-outline-color, #4575cd4d),
+        inset 0 -1px 0 #d45622, inset 0 0 0 1px #e16d2c,
+        0 1px 1px rgba(0, 0, 0, 0.1), 0 2px 4px rgba(0, 0, 0, 0.075);
+
+    /* ---- Success ---- */
+    --success: oklch(0.78 0.23 135.7);
+    --success-foreground: oklch(0 0 0);
+    --shadow-success:
+        0 0 0 var(--button-outline, 0px) var(--button-outline-color, #4575cd4d),
+        inset 0 -1px 0 #2d997c, inset 0 0 0 1px #60cc9a,
+        0 1px 1px rgba(0, 0, 0, 0.1), 0 2px 4px rgba(0, 0, 0, 0.075);
+
+    /* ---- Muted / Border / Input / Ring ---- */
+    --muted: oklch(0.18 0.03 239.89);
+    --muted-foreground: oklch(0.73 0.08 232.38);
+    --border: oklch(0.44 0.08 240.49);
+    --input: oklch(0.22 0.03 238.67);
+    --input-border: oklch(0.72 0.14 246.37);
+    --ring: oklch(0.72 0.14 246.36);
+
+    /* ---- Charts ---- */
+    --chart-1: oklch(0.488 0.243 264.376);
+    --chart-2: oklch(0.696 0.17 162.48);
+    --chart-3: oklch(0.769 0.188 70.08);
+    --chart-4: oklch(0.627 0.265 303.9);
+    --chart-5: oklch(0.645 0.246 16.439);
+
+    /* ---- Sidebar ---- */
+    --sidebar: oklch(0.205 0 0);
+    --sidebar-foreground: oklch(0.985 0 0);
+    --sidebar-primary: oklch(0.488 0.243 264.376);
+    --sidebar-primary-foreground: oklch(0.985 0 0);
+    --sidebar-accent: oklch(0.269 0 0);
+    --sidebar-accent-foreground: oklch(0.985 0 0);
+    --sidebar-border: oklch(0.269 0 0);
+    --sidebar-ring: oklch(0.439 0 0);
+
+    /* ---- Highlight ---- */
+    --highlight: oklch(0.39 0.07 240);
+    --highlight-foreground: oklch(0.99 0 0);
+
+    /* ---- Info ---- */
+    --info: oklch(0.62 0.2 262.45);
+    --info-foreground: oklch(0 0 0);
+
+    /* ---- Radii ---- */
+    --radius-md: 4px;
+
+    /* ---- Elevation shadows ---- */
+    --elevation-xs: 0 1px 2px rgb(0 0 0 / 0.2);
+    --elevation-sm: 0 1px 3px rgb(0 0 0 / 0.3), 0 1px 2px -1px rgb(0 0 0 / 0.3);
+    --elevation-md:
+        0 4px 6px -1px rgb(0 0 0 / 0.3), 0 2px 4px -2px rgb(0 0 0 / 0.3);
+    --elevation-lg:
+        0 10px 15px -3px rgb(0 0 0 / 0.4), 0 4px 6px -4px rgb(0 0 0 / 0.3);
+
+    /* ---- Depth shadow ---- */
+    --depth-shadow: 0 -1px rgba(255, 255, 255, 0.08);
+
+    /* ---- Surface tint ---- */
+    --surface-tint: color-mix(in srgb, var(--input) 32%, transparent);
+    --surface-tint-hover: color-mix(in srgb, var(--input) 48%, transparent);
+    --surface-tint-active: color-mix(in srgb, var(--input) 64%, transparent);
+
+    /* ---- Layout ---- */
+    --bg-clip-mode: border-box;
+}

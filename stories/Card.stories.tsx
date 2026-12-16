@@ -64,3 +64,25 @@ export const Inset: Story = {
     </Card>
   ),
 };
+
+export const Dark: Story = {
+  render: () => (
+    <Card variant="dark" className="w-full max-w-xs gap-3">
+      <CardHeader>
+        <CardTitle>Holloway Demo</CardTitle>
+        <CardDescription>in 11m</CardDescription>
+      </CardHeader>
+      <CardPanel>
+        <a href="https://meet.google.com">meet.google.com/mjb-rggr-pah</a>
+      </CardPanel>
+      <CardFooter className="gap-2">
+        <Button variant="secondary" className="flex-1">
+          Plan a convo
+        </Button>
+        <Button variant="secondary" className="flex-1">
+          Help me prep
+        </Button>
+      </CardFooter>
+    </Card>
+  ),
+};

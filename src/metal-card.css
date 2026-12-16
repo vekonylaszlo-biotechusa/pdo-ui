@@ -1,0 +1,11 @@
+/* Metal card grain. Kept out of styles.css so the 44KB inlined PNG is only
+   loaded by consumers that actually render <MetalCard>. */
+.noise {
+    inset: 0;
+    flex: 0 0 auto;
+    position: absolute;
+    pointer-events: none;
+    z-index: 999;
+    background-image: url("./lib/noise-light.png?inline");
+    opacity: var(--noise-opacity, 0.2);
+}

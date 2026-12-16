@@ -45,7 +45,7 @@ function SheetBackdrop({ className, ...props }: SheetPrimitive.Backdrop.Props) {
   return (
     <SheetPrimitive.Backdrop
       className={cn(
-        'fixed inset-0 z-50 bg-backdrop backdrop-blur-[var(--panel-blur)] transition-all duration-normal data-ending-style:opacity-0 data-starting-style:opacity-0',
+        'fixed inset-0 z-50 bg-backdrop backdrop-blur-[var(--panel-blur)] transition-[opacity,backdrop-filter] duration-normal data-ending-style:opacity-0 data-starting-style:opacity-0',
         className,
       )}
       data-slot="sheet-backdrop"

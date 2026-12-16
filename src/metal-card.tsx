@@ -1,6 +1,7 @@
 import { Icon, LucideProps } from "lucide-react";
 import { ReactNode, useMemo } from "react";
 import { cn } from "./lib/utils";
+import "./metal-card.css";
 
 export interface MetalCardProps {
   icon: React.ForwardRefExoticComponent<

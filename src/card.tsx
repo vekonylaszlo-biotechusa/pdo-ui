@@ -3,7 +3,7 @@ import type * as React from "react";
 import { cn } from "./lib/utils";
 
 interface CardProps extends React.ComponentProps<"div"> {
-  variant?: "default" | "inset";
+  variant?: "default" | "inset" | "dark";
 }
 function Card({ className, variant = "default", ...props }: CardProps) {
   return (
@@ -13,10 +13,12 @@ function Card({ className, variant = "default", ...props }: CardProps) {
         {
           "shadow-card-shadow": variant === "default",
           "bg-card-inset border-card-inset-border": variant === "inset",
+          "shadow-card-shadow border-transparent": variant === "dark",
         },
         className,
       )}
       data-slot="card"
+      data-variant={variant}
       {...props}
     />
   );

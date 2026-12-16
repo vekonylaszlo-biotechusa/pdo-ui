@@ -6,7 +6,7 @@ import type * as React from "react";
 import { cn } from "./lib/utils";
 
 const buttonVariants = cva(
-  " text-[14px] relative rounded-md inline-flex active:scale-[0.975] will-change-transform shrink-0 cursor-pointer items-center justify-center  whitespace-nowrap rounded-md font-semibold text-sm outline-none pointer-coarse:after:absolute pointer-coarse:after:size-full pointer-coarse:after:min-h-11 pointer-coarse:after:min-w-11 focus-visible:ring-2 focus-visible:ring-ring focus-visible:ring-offset-1 focus-visible:ring-offset-background disabled:pointer-events-none disabled:opacity-disabled [&_svg:not([class*='size-'])]:size-4 [&_svg]:pointer-events-none [&_svg]:shrink-0 transition-all duration-fast ease-out",
+  " text-[14px] relative rounded-md inline-flex active:scale-[0.975] shrink-0 cursor-pointer items-center justify-center  whitespace-nowrap rounded-md font-semibold text-sm outline-none pointer-coarse:after:absolute pointer-coarse:after:size-full pointer-coarse:after:min-h-11 pointer-coarse:after:min-w-11 focus-visible:ring-2 focus-visible:ring-ring focus-visible:ring-offset-1 focus-visible:ring-offset-background disabled:pointer-events-none disabled:opacity-disabled [&_svg:not([class*='size-'])]:size-4 [&_svg]:pointer-events-none [&_svg]:shrink-0 transition-[background-color,color,box-shadow,transform] duration-fast ease-out",
   {
     defaultVariants: {
       size: "default",
@@ -35,7 +35,7 @@ const buttonVariants = cva(
         link: "border-transparent underline-offset-4 hover:underline",
         secondary:
           "bg-secondary text-secondary-foreground shadow-secondary hover:bg-secondary/90",
-        test: "text-primary-foreground bg-gradient-to-b from-primary-from to-primary-to hover:from-[#228e22] hover:to-[#00761e] active:shadow-primary-active shadow-primary  border-none transition-all duration-fast",
+        test: "text-primary-foreground bg-gradient-to-b from-primary-from to-primary-to hover:from-[#228e22] hover:to-[#00761e] active:shadow-primary-active shadow-primary  border-none transition-[box-shadow,color,opacity] duration-fast",
       },
     },
   },
@@ -59,6 +59,8 @@ function Button({
   const defaultProps = {
     className: cn(buttonVariants({ className, size, variant })),
     "data-slot": "button",
+    "data-variant": variant ?? "default",
+    "data-size": size ?? "default",
     type: typeValue,
   };
 
